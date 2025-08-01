@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    background-color: #FADADD;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+#image-container {
+    max-width: 100%;
+    overflow: hidden;
+}
+
+#image-container img {
+    width: 400px; /* Reasonable fixed width for desktops */
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+#question {
+    margin-top: -30px;
+    font-family: 'Arial', sans-serif;
+    font-size: 45px;
+    justify-content: center;
+    max-width: 100%;
+    line-height: 1.2;
+}
+
+#options {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 26px;
+    font-family: 'Sacramento', cursive;
+    background-color: #FB607F;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* ------------------------ */
+/* 📱 Mobile-specific tweaks */
+/* ------------------------ */
+@media (max-width: 768px) {
+    #question {
+        font-size: 7vw;
+    }
+
+    button {
+        font-size: 6vw;
+        padding: 10px 20px;
+    }
+
+    #image-container img {
+        width: 90vw;
+    }
+
+    #container {
+        padding: 20px;
+    }
+}
